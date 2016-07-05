@@ -1,1 +1,2 @@
 # How do you set up the Digital Ocean server?
+The server was hosted on a DigitalOcean server, using the Namecheap domain registrar and DigitalOcean's AA nameservers. A python virtualenv was then created with all of the libraries used in our project (Flask, Numpy, Pandas, etc). Afterwards, PostgreSQL was installed for future builds. Our site was served by Gunicorn via WSGI. Gunicorn was chosen due to its reputation for reliability and robust features. We then rerouted urls via NGINX to ensure site reliability. 
