@@ -11,3 +11,5 @@ We broke our tests up by the models. For each model, we ensured that it was read
 ### Legislature
 
 ### Contributors
+
+These unit tests are very important because they help us ensure that the model framework is properly setup for use in this phase of production and throughout the future.
