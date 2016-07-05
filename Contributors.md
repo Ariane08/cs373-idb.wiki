@@ -1,0 +1,25 @@
+#Contributor
+***
+This page will show all the Contributor of the bills
+
+Each of the contributor will be listed with following attributes:
+
+***
+##Attributes
+***
+Name: The name of the contributor 
+
+Type: Either individual or entity
+
+Bills: bills contributed by the contributor 
+
+Contributions: The amount of the money contributed by the contributor
+
+Zip code: The zip code of the contributor
+
+***
+##Links
+***
+The page should provide the link to the bills supported by the contributor
+
+The page should also provide the link to the Contributions made by the contributor
