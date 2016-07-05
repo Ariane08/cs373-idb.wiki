@@ -39,7 +39,9 @@ Cosponsors: other people/groups who sponsored the bill
 
 The Bills page should provide you the link into the house of representative or senator who purposed the bill 
 
+***
 ##Bill's Table
+***
 
 The Bill's table (accessible by navigation bar) consists of a simple html table within a div container class. The table rows and headers utilize the bootstrap table and table-responsive classes.
 
