@@ -20,5 +20,5 @@ Welcome to the wiki our Cui Bono web application, your go-to Texan Legislature d
 * Yu Zhong : Flask, Technical report, front end, Unit tests
 * Stewart Johnson : UML diagram
 * Evan Mosseri : Data Mining, Web Scraping, SQL Alchemy, Flask App, Flask Templating, Front End/Back End Development
-* Ariane Youmsi : API, Technical Report, Issues
+* Ariane Youmsi : The API on Apiary, Technical Report, Issues
 * Adam Miller : Unit tests
