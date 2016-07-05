@@ -16,7 +16,8 @@ Since each bill can be differentiate by the prefix plus the number, we can use u
 
 A example of the unit test will be:
 
-`def test_bill1(self):
+`
+def test_bill1(self):
 
            bill1 = query.filter_by(number=1, prefix = "House")
 
