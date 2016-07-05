@@ -4,6 +4,8 @@ Bill is a draft of a proposed statute (Act Of Parliament) which must be approved
 
 The Bills Page will list all the bills purposed in Texas.  
 
+Each bill will have the following attributes:
+
 ***
 ## Attributes
 ***
