@@ -31,9 +31,7 @@ Cosponsors: other people/groups who sponsored the bill
 ##Links 
 ***
 
-The Bills page should provide you the link into the legislator or senator who purposed the bill
-
-The Bills page should also provide you the link into the contributor who sponsor the bill
+The Bills page should provide you the link into the legislator or senator who purposed the bill 
 
 
 
