@@ -18,4 +18,6 @@ On this page you can sort the results of the bill by various attributes such as 
 
 Finally you may click on the **about** tab in the navigation bar to get a page of the Biography and job description of our incredible software engineers. 
 
+'Image of the about page'
+
 You now officially know everything you'll need to navigate our website. We hope this helps educate everyone about the Texas Legislature. Don't forget to vote!!!
