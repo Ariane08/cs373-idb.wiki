@@ -4,4 +4,12 @@ CuiBono is a website that allows you to "Follow the Money" within the Texas Legi
 
 Navigating through the website is easy with the Navigation bar at the top of each page.
 
-<image of navigation>
+## Using the website
+
+How does one seize this Unique opportunity? It's simple. 
+< image of splash page >
+From the splash page, click on one of models in the top right to get a list of available data. In this case we have the data about the Bill model.
+ < image of one of models after clicked >
+On this page you you can sort the results by a various attributes and relationships. Clicking on the name or sprite of an individual entry will take you to its page.
+
+
