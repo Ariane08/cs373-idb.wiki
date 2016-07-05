@@ -11,7 +11,7 @@ Name: The name of the contributor
 
 Type: Either individual or entity
 
-Bills: bills contributed by the contributor 
+LegislatorName : Name of the legislator who got supported by the contributor
 
 Contributions: The amount of the money contributed by the contributor
 
