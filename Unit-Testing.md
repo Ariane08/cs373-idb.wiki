@@ -17,18 +17,17 @@ Since each bill can be differentiate by the prefix plus the number, we can use u
 A example of the unit test will be:
 
 `
+           def test_bill1(self):
 
-def test_bill1(self):
+               bill1 = query.filter_by(number=1, prefix = "House")
 
-           bill1 = query.filter_by(number=1, prefix = "House")
+               assert bill1.Authors is "John Otto"
 
-           assert bill1.Authors is "John Otto"
+               assert bill1.sessionID is "84R"
 
-           assert bill1.sessionID is "84R"
+               assert bill1.sessionYear is "2015"
 
-           assert bill1.sessionYear is "2015"
-
-           assert bill1.Sponsors is "Senator Jane Nelson"
+               assert bill1.Sponsors is "Senator Jane Nelson"
 `
 
 
