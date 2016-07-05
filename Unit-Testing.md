@@ -15,8 +15,6 @@ The model can filter the bills by number and prefix.
 Since each bill can be differentiate by the prefix plus the number, we can use unit-test to make sure users getting the right information of the exact bill by passing in the number of the bill and the prefix of the bill.
 
 A example of the unit test will be:
-
-`
            
         def test_bill1(self):
 
@@ -29,8 +27,6 @@ A example of the unit test will be:
                assert bill1.sessionYear is "2015"
 
                assert bill1.Sponsors is "Senator Jane Nelson"
-`
-
 
 ### Legislators
 ***
