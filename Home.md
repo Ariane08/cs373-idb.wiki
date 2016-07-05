@@ -17,8 +17,8 @@ Welcome to the wiki our Cui Bono web application, your go-to Texan Legislature d
 
 ### Responsibilities
 * Luke Heytens :  Bootstrap, CSS, Created Contribution, Bill and Legislator pages and tables, flask, Issues
-* Yu Zhong : Flask, Technical report, front end, Issues
+* Yu Zhong : Flask, Technical report, front end, Unit tests
 * Stewart Johnson : UML diagram
 * Evan Mosseri : Data Mining, Web Scraping, SQL Alchemy, Flask App, Flask Templating, Front End/Back End Development
 * Ariane Youmsi : API, Technical Report, Issues
-* Adam Miller : 
+* Adam Miller : Unit tests
