@@ -1,1 +1,1 @@
-Welcome to the cs373-idb wiki!
+This is the technical report for Cui Bono.
