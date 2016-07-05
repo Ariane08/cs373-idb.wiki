@@ -9,17 +9,21 @@ Each bill will have the following attributes:
 ***
 ## Attributes
 ***
+prefix: The prefix is to help to distinguish between house bills and senate bills
+
+        The "Senate" represents the bill is for senate
+ 
+        The "House" represents the bill is for house of representative
+
+Number: The number of the bill is used to differentiate one from the others
+
+Party: The political party of the legislator 
+
+When you click on the number of the bill the following attribute will show: 
+
 Authors: people who wrote the bill
 
 Coauthors: people who helped with writing the bill
-
-prefix: The prefix is to help to distinguish between house bills and senate bills
-
-        The "S" represents the bill is for senate
- 
-        The "H" represents the bill is for house
-
-Number: The number of the bill is used to differeniate one from the others
 
 Session Year: The year of the bill is voted/discussed in the house/senate
 
@@ -36,8 +40,5 @@ Cosponsors: other people/groups who sponsored the bill
 The Bills page should provide you the link into the house of representative or senator who purposed the bill 
 
   
-
-
-
 
            
