@@ -1,6 +1,6 @@
 #Contributor
 ***
-This page will show all the Contributor of the bills
+This page will show all the Contributors of the legislators.
 
 Each of the contributor will be listed with following attributes:
 
