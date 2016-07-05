@@ -24,7 +24,7 @@ Sponsors: The main people/groups who sponsored the bill
 Cosponsors: other people/groups who sponsored the bill 
 
 ***
-Links 
+##Links 
 ***
 
 The Bills page should provide you the link into the legislator or senator who purposed the bill
