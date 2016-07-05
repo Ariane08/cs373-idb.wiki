@@ -13,7 +13,7 @@ Welcome to the wiki our Cui Bono web application, your go-to Texan Legislature d
 
 * Ariane Youmsi : " My name is Ariane Youmsi and I am a Senior graduating this summer.I am from Cameroon which is a country in West Africa. I will later on move to houston where I will be working for AIG. I am from Cameroon which is a country in West Africa. I speak both French and English and I love technology!!"
 
-* Adam Miller : 
+* Adam Miller : "Hi, I’m Adam Miller and I’m currently a senior at the University of Texas. The field that I’m most interested in is some type of game design or computer security. Outside of class I enjoy playing games with my friends. Once I’m done with UT I want to start visiting different countries before I start to work."
 
 ### Responsibilities
 * Luke Heytens :  Bootstrap, CSS, Created Contribution, Bill and Legislator pages and tables, flask, Issues
