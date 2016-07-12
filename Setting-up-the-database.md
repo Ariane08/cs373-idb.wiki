@@ -16,25 +16,3 @@ pip3 install Flask-SQLAlchemy
 
 ## Database Setup
 
-We used Postgresql for our database. To set up the database on the digital Ocean server you first need to install postgresql using the command: 
-
-    sudo apt-get install postgresql
-
-The next step is to connect as the Postgres user and change the postgres user password:
-
-    sudo -u postgres psql postgres
-
-    \password <password>
-You may even want to create a new user that matches your OS user name. For example, if you were logged in as root, you would create a new user in postgresql named root: 
-```
-useradd root
-```
-and later, change its password:
-```
-\passwd root
-```
-
-Quit out of postgresql:
-`
-    \q
-`  
